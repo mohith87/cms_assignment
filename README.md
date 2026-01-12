@@ -34,20 +34,20 @@ A full-stack content management system for managing educational programs, terms,
 ## ✨ Features
 
 ### Core Functionality
-- ✅ **Multi-Language Support**: Programs and lessons support multiple languages (Telugu, English, Hindi)
-- ✅ **Scheduled Publishing**: Schedule lessons to publish automatically at specific times
-- ✅ **Role-Based Access Control**: Admin, Editor, and Viewer roles with different permissions
-- ✅ **Asset Management**: Support for multiple asset variants (portrait, landscape, square, banner)
-- ✅ **Public Catalog API**: RESTful API for consuming published content
-- ✅ **Auto-Publishing**: Programs automatically publish when they have ≥1 published lesson
+-  **Multi-Language Support**: Programs and lessons support multiple languages (Telugu, English, Hindi)
+-  **Scheduled Publishing**: Schedule lessons to publish automatically at specific times
+-  **Role-Based Access Control**: Admin, Editor, and Viewer roles with different permissions
+-  **Asset Management**: Support for multiple asset variants (portrait, landscape, square, banner)
+-  **Public Catalog API**: RESTful API for consuming published content
+-  **Auto-Publishing**: Programs automatically publish when they have ≥1 published lesson
 
 ### Technical Features
-- ✅ **Database Constraints**: Comprehensive constraints and indexes for data integrity
-- ✅ **Concurrency-Safe Worker**: Row-level locking for safe concurrent publishing
-- ✅ **Cursor-Based Pagination**: Efficient pagination for catalog API
-- ✅ **Cache Headers**: Proper caching for public catalog endpoints
-- ✅ **Health Check Endpoint**: Database connectivity monitoring
-- ✅ **Structured Logging**: Request correlation IDs and structured logs
+-  **Database Constraints**: Comprehensive constraints and indexes for data integrity
+-  **Concurrency-Safe Worker**: Row-level locking for safe concurrent publishing
+-  **Cursor-Based Pagination**: Efficient pagination for catalog API
+-  **Cache Headers**: Proper caching for public catalog endpoints
+-  **Health Check Endpoint**: Database connectivity monitoring
+- **Structured Logging**: Request correlation IDs and structured logs
 
 ## 🚀 Quick Start
 
@@ -152,13 +152,13 @@ Test Credentials:
 - Normalized tables with uniqueness constraints
 
 ### Key Constraints
-- ✅ Unique `(program_id, term_number)`
-- ✅ Unique `(term_id, lesson_number)`
-- ✅ Unique topic names
-- ✅ Primary language must be in available languages
-- ✅ Scheduled lessons must have `publish_at`
-- ✅ Published lessons must have `published_at`
-- ✅ Video lessons must have `duration_ms`
+-  Unique `(program_id, term_number)`
+-  Unique `(term_id, lesson_number)`
+-  Unique topic names
+-  Primary language must be in available languages
+-  Scheduled lessons must have `publish_at`
+-  Published lessons must have `published_at`
+-  Video lessons must have `duration_ms`
 
 ### Indexes
 - `lesson(status, publish_at)` - For worker queries
@@ -558,3 +558,4 @@ Built with ❤️ for the CMS Catalog System assignment.
 
 **Note**: This is a demonstration project showcasing full-stack development with Node.js, Express, React, PostgreSQL, and Docker. The implementation follows production-grade patterns including proper error handling, validation, authentication, authorization, database constraints, indexes, and concurrency safety.
 >>>>>>> a56c487 (Initial project upload)
+
